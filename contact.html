@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Contact Manager</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #2f3238;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }
+
+    .container {
+        max-width: 600px;
+        margin: auto;
+        background: rgb(255, 255, 255);
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    label {
+        font-weight: bold;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 5px 0 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    button {
+        padding: 10px;
+        background: #2563eb;
+        color: white;
+        border: none;
+        width: 100%;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    button:hover {
+        background: #1e40af;
+    }
+
+    .contact {
+        display: flex;
+        justify-content: space-between;
+        background: #f9fafb;
+        padding: 10px;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        border-left: 4px solid #2563eb;
+    }
+
+    .delete-btn {
+        background: red;
+        color: white;
+        border: none;
+        width: 200px;
+        padding: 10px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .delete-btn:hover {
+        background: darkred;
+    }
+
+    #search {
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Simple Contact Manager</h1>
+
+<div class="container">
+
+    <label>Name</label>
+    <input type="text" id="name">
+
+    <label>Phone</label>
+    <input type="text" id="phone">
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <button id="addBtn">Add Contact</button>
+
+    <label>Search Contact</label>
+    <input type="text" id="search" placeholder="Search by name...">
+
+    <div id="contactList"></div>
+
+</div>
+
+<script src="contact.js"></script>
+
+</body>
+</html>
